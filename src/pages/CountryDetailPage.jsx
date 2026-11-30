@@ -117,6 +117,43 @@ function VideoList({ items, onPlay }) {
   )
 }
 
+function BlogList({ items }) {
+  if (!items || items.length === 0) return null
+  return (
+    <section className="detail-section">
+      <h3>Living-in Blogs</h3>
+      <ul className="plain-list blog-list">
+        {items.map((blog, i) => (
+          <li key={i}>
+            <a
+              className="blog-link"
+              href={blog.link}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {blog.header}
+            </a>
+            {blog.translated_link ? (
+              <>
+                {' '}
+                <a
+                  className="blog-translated"
+                  href={blog.translated_link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  (translated)
+                </a>
+              </>
+            ) : null}
+            <p className="blog-description">{blog.description}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
 export default function CountryDetailPage() {
   const { continentSlug, countrySlug } = useParams()
   const { continent, status: indexStatus } = useContinent(continentSlug)
@@ -261,6 +298,13 @@ export default function CountryDetailPage() {
       <LandmarkList items={data.landmarks} continentSlug={continent.slug} countrySlug={countrySlug} />
       <CulturalEventList items={data.cultural_events} />
 
+      {(data.blogs?.length > 0 || data.five_youtube_video_titles?.length > 0) && (
+        <div className="blogs-videos-row">
+          <BlogList items={data.blogs} />
+          <VideoList items={data.five_youtube_video_titles} onPlay={setActiveVideo} />
+        </div>
+      )}
+
       {data.food_writeup && (
         <section className="detail-section">
           <h3>Food & Cuisine</h3>
@@ -291,8 +335,6 @@ export default function CountryDetailPage() {
       <CommentarySection commentary={data.commentary} />
 
       <EconomicsSection economics={data.economics} />
-
-      <VideoList items={data.five_youtube_video_titles} onPlay={setActiveVideo} />
 
       {activeVideo && (
         <VideoModal

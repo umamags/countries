@@ -446,6 +446,51 @@
   fill: var(--text-h);
 }
 
+/* Blogs and suggested videos, side by side */
+
+.blogs-videos-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 26px;
+}
+
+.blogs-videos-row .detail-section {
+  margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .blogs-videos-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.blog-list li {
+  margin-bottom: 12px;
+}
+
+.blog-link {
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.blog-link:hover {
+  text-decoration: underline;
+}
+
+.blog-translated {
+  font-size: 0.9em;
+  color: var(--text);
+}
+
+.blog-description {
+  margin: 2px 0 0;
+  font-size: 0.95em;
+  color: var(--text);
+}
+
 /* Suggested videos */
 
 .video-link {

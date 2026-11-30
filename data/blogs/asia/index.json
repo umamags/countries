@@ -1,0 +1,237 @@
+{
+  "generated": "2026-11-30",
+  "format": {
+    "country": "string",
+    "blogs": [
+      {
+        "header": "Blog name — Author, City",
+        "description": "What daily life it shows",
+        "link": "Original blog URL",
+        "language": "Blog language",
+        "translated_link": "Google Translate to English URL, or null if English"
+      }
+    ]
+  },
+  "asia_countries_in_batches": [
+    {
+      "country": "Afghanistan",
+      "file": "afghanistan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Armenia",
+      "file": "armenia.json",
+      "blogs": 5
+    },
+    {
+      "country": "Azerbaijan",
+      "file": "azerbaijan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Bahrain",
+      "file": "bahrain.json",
+      "blogs": 5
+    },
+    {
+      "country": "Bangladesh",
+      "file": "bangladesh.json",
+      "blogs": 5
+    },
+    {
+      "country": "Bhutan",
+      "file": "bhutan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Brunei",
+      "file": "brunei.json",
+      "blogs": 5
+    },
+    {
+      "country": "Cambodia",
+      "file": "cambodia.json",
+      "blogs": 5
+    },
+    {
+      "country": "Georgia",
+      "file": "georgia.json",
+      "blogs": 5
+    },
+    {
+      "country": "Indonesia",
+      "file": "indonesia.json",
+      "blogs": 5
+    },
+    {
+      "country": "Iran",
+      "file": "iran.json",
+      "blogs": 5
+    },
+    {
+      "country": "Iraq",
+      "file": "iraq.json",
+      "blogs": 5
+    },
+    {
+      "country": "Israel",
+      "file": "israel.json",
+      "blogs": 5
+    },
+    {
+      "country": "Jordan",
+      "file": "jordan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Kazakhstan",
+      "file": "kazakhstan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Kuwait",
+      "file": "kuwait.json",
+      "blogs": 5
+    },
+    {
+      "country": "Kyrgyzstan",
+      "file": "kyrgyzstan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Laos",
+      "file": "laos.json",
+      "blogs": 5
+    },
+    {
+      "country": "Lebanon",
+      "file": "lebanon.json",
+      "blogs": 5
+    },
+    {
+      "country": "Malaysia",
+      "file": "malaysia.json",
+      "blogs": 5
+    },
+    {
+      "country": "Maldives",
+      "file": "maldives.json",
+      "blogs": 5
+    },
+    {
+      "country": "Mongolia",
+      "file": "mongolia.json",
+      "blogs": 5
+    },
+    {
+      "country": "Myanmar",
+      "file": "myanmar.json",
+      "blogs": 5
+    },
+    {
+      "country": "Nepal",
+      "file": "nepal.json",
+      "blogs": 5
+    },
+    {
+      "country": "North Korea",
+      "file": "north-korea.json",
+      "blogs": 5
+    },
+    {
+      "country": "Oman",
+      "file": "oman.json",
+      "blogs": 5
+    },
+    {
+      "country": "Pakistan",
+      "file": "pakistan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Palestine",
+      "file": "palestine.json",
+      "blogs": 5
+    },
+    {
+      "country": "Philippines",
+      "file": "philippines.json",
+      "blogs": 5
+    },
+    {
+      "country": "Qatar",
+      "file": "qatar.json",
+      "blogs": 5
+    },
+    {
+      "country": "Saudi Arabia",
+      "file": "saudi-arabia.json",
+      "blogs": 5
+    },
+    {
+      "country": "Singapore",
+      "file": "singapore.json",
+      "blogs": 5
+    },
+    {
+      "country": "South Korea",
+      "file": "south-korea.json",
+      "blogs": 5
+    },
+    {
+      "country": "Sri Lanka",
+      "file": "sri-lanka.json",
+      "blogs": 5
+    },
+    {
+      "country": "Syria",
+      "file": "syria.json",
+      "blogs": 5
+    },
+    {
+      "country": "Taiwan",
+      "file": "taiwan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Tajikistan",
+      "file": "tajikistan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Thailand",
+      "file": "thailand.json",
+      "blogs": 5
+    },
+    {
+      "country": "Timor-Leste",
+      "file": "timor-leste.json",
+      "blogs": 5
+    },
+    {
+      "country": "Turkmenistan",
+      "file": "turkmenistan.json",
+      "blogs": 5
+    },
+    {
+      "country": "United Arab Emirates",
+      "file": "united-arab-emirates.json",
+      "blogs": 5
+    },
+    {
+      "country": "Uzbekistan",
+      "file": "uzbekistan.json",
+      "blogs": 5
+    },
+    {
+      "country": "Vietnam",
+      "file": "vietnam.json",
+      "blogs": 5
+    },
+    {
+      "country": "Yemen",
+      "file": "yemen.json",
+      "blogs": 5
+    }
+  ]
+}
