@@ -107,7 +107,10 @@ function pickCluster(features) {
  * covers a handful of countries; renders nothing if `countryName` isn't in
  * it, so it's safe to drop into any country page unconditionally.
  */
-export default function StateMap({ countryName, height = 320 }) {
+// highlightIso: ISO code of the region to highlight (e.g. the state being viewed).
+// linkableIsos: Set of ISO codes that can be clicked; onRegionClick(iso) is called on click.
+// Renders only the map (no heading); the caller provides the section wrapper.
+export default function StateMap({ countryName, height = 320, highlightIso = null, linkableIsos = null, onRegionClick = null }) {
   const { status, featureCollection, colorByCountry } = useStatesAtlas()
 
   const countryFeatures = useMemo(() => {
@@ -135,9 +138,7 @@ export default function StateMap({ countryName, height = 320 }) {
   if (status === 'error' || (status === 'ready' && countryFeatures.length === 0)) return null
 
   return (
-    <section className="detail-section">
-      <h3>States &amp; Provinces</h3>
-      <div className="map-container map-container-focus">
+    <div className="map-container map-container-focus">
         {status === 'loading' ? (
           <p className="map-status">Loading map…</p>
         ) : (
@@ -150,9 +151,18 @@ export default function StateMap({ countryName, height = 320 }) {
             {countryFeatures.map((f) => {
               const name = f.properties ? f.properties.name : undefined
               const colorIndex = colorByName ? colorByName.get(name) : undefined
+              const iso = f.properties ? f.properties.iso_3166_2 : null
               const colorClass = colorIndex != null && colorIndex >= 0 ? `map-country-color-${colorIndex}` : ''
+              const highlightClass = highlightIso && iso === highlightIso ? 'is-highlighted' : ''
+              const clickable = Boolean(onRegionClick && iso && linkableIsos && linkableIsos.has(iso))
+              const clickClass = clickable ? 'is-clickable' : ''
               return (
-                <path key={name} d={path(f)} className={`map-country ${colorClass}`}>
+                <path
+                  key={name}
+                  d={path(f)}
+                  className={`map-country ${colorClass} ${highlightClass} ${clickClass}`.trim()}
+                  onClick={clickable ? () => onRegionClick(iso) : undefined}
+                >
                   <title>{name}</title>
                 </path>
               )
@@ -160,6 +170,5 @@ export default function StateMap({ countryName, height = 320 }) {
           </svg>
         )}
       </div>
-    </section>
   )
 }

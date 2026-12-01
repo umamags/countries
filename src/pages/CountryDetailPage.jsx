@@ -4,8 +4,8 @@ import { useContinent } from '../data/IndexContext'
 import { useCountry } from '../data/useCountry'
 import { useFavorites } from '../data/FavoritesContext'
 import WorldMap from '../components/WorldMap'
-import StateMap from '../components/StateMap'
-import VideoModal from '../components/VideoModal'
+import StatesSection from '../components/StatesSection'
+import LivingInCinema from '../components/LivingInCinema'
 import FlagModal from '../components/FlagModal'
 import Breadcrumb from '../components/Breadcrumb'
 import CommentarySection from '../components/CommentarySection'
@@ -91,75 +91,11 @@ function CulturalEventList({ items }) {
   )
 }
 
-function VideoList({ items, onPlay }) {
-  if (!items || items.length === 0) return null
-  return (
-    <section className="detail-section">
-      <h3>Suggested Videos</h3>
-      <ul className="plain-list">
-        {items.map((item, i) => {
-          const title = typeof item === 'string' ? item : item.title
-          const videoId = typeof item === 'string' ? null : item.video_id
-          return (
-            <li key={i}>
-              {videoId ? (
-                <button type="button" className="video-link" onClick={() => onPlay({ title, videoId })}>
-                  ▶ {title}
-                </button>
-              ) : (
-                title
-              )}
-            </li>
-          )
-        })}
-      </ul>
-    </section>
-  )
-}
-
-function BlogList({ items }) {
-  if (!items || items.length === 0) return null
-  return (
-    <section className="detail-section">
-      <h3>Living-in Blogs</h3>
-      <ul className="plain-list blog-list">
-        {items.map((blog, i) => (
-          <li key={i}>
-            <a
-              className="blog-link"
-              href={blog.link}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {blog.header}
-            </a>
-            {blog.translated_link ? (
-              <>
-                {' '}
-                <a
-                  className="blog-translated"
-                  href={blog.translated_link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  (translated)
-                </a>
-              </>
-            ) : null}
-            <p className="blog-description">{blog.description}</p>
-          </li>
-        ))}
-      </ul>
-    </section>
-  )
-}
-
 export default function CountryDetailPage() {
   const { continentSlug, countrySlug } = useParams()
   const { continent, status: indexStatus } = useContinent(continentSlug)
   const { status, data, error } = useCountry(continent?.name, countrySlug)
   const { isFavorite, toggleFavorite } = useFavorites()
-  const [activeVideo, setActiveVideo] = useState(null)
   const [showFlagModal, setShowFlagModal] = useState(false)
   const navigate = useNavigate()
 
@@ -236,7 +172,7 @@ export default function CountryDetailPage() {
         </div>
       )}
 
-      <StateMap countryName={data.country} height={340} />
+      <StatesSection countryName={data.country} continentSlug={continent.slug} countrySlug={countrySlug} />
 
       {data.flag && (
         <div className="flag-section">
@@ -298,12 +234,7 @@ export default function CountryDetailPage() {
       <LandmarkList items={data.landmarks} continentSlug={continent.slug} countrySlug={countrySlug} />
       <CulturalEventList items={data.cultural_events} />
 
-      {(data.blogs?.length > 0 || data.five_youtube_video_titles?.length > 0) && (
-        <div className="blogs-videos-row">
-          <BlogList items={data.blogs} />
-          <VideoList items={data.five_youtube_video_titles} onPlay={setActiveVideo} />
-        </div>
-      )}
+      <LivingInCinema blogs={data.blogs} videos={data.five_youtube_video_titles} />
 
       {data.food_writeup && (
         <section className="detail-section">
@@ -335,14 +266,6 @@ export default function CountryDetailPage() {
       <CommentarySection commentary={data.commentary} />
 
       <EconomicsSection economics={data.economics} />
-
-      {activeVideo && (
-        <VideoModal
-          title={activeVideo.title}
-          videoId={activeVideo.videoId}
-          onClose={() => setActiveVideo(null)}
-        />
-      )}
 
       {showFlagModal && (
         <FlagModal flag={data.flag} countryName={data.country} onClose={() => setShowFlagModal(false)} />

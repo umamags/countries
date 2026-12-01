@@ -485,6 +485,20 @@
   color: var(--text);
 }
 
+.video-channel {
+  font-size: 0.9em;
+  color: var(--text);
+}
+
+.state-link-grid {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 6px 16px;
+}
+
 .blog-description {
   margin: 2px 0 0;
   font-size: 0.95em;
