@@ -15,6 +15,10 @@ import TradeSection from '../components/TradeSection'
 import AidLoansSection from '../components/AidLoansSection'
 import { slugify } from '../utils/slug'
 
+// Every map on the country page (reference image, country map, neighbour map)
+// is drawn inside a frame of this height so the pair lines up.
+const COUNTRY_MAP_HEIGHT = 340
+
 function Fact({ label, value }) {
   if (!value) return null
   return (
@@ -143,37 +147,44 @@ export default function CountryDetailPage() {
       </div>
 
       <div className="country-maps-row">
-      {data.reference_map ? (
-        <div className="reference-map">
-          <img
-            src={`${import.meta.env.BASE_URL}${data.reference_map.image}`}
-            alt={`Reference map of ${data.country} showing major cities`}
-            className="reference-map-image"
-          />
-          <a
-            className="reference-map-credit"
-            href={data.reference_map.source_url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {data.reference_map.attribution} ↗
-          </a>
+        <div className="country-map-column">
+          {data.reference_map ? (
+            <>
+              <div className="map-frame">
+                <img
+                  src={`${import.meta.env.BASE_URL}${data.reference_map.image}`}
+                  alt={`Reference map of ${data.country} showing major cities`}
+                  className="map-frame-image"
+                />
+              </div>
+              <a
+                className="map-caption reference-map-credit"
+                href={data.reference_map.source_url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {data.reference_map.attribution} ↗
+              </a>
+            </>
+          ) : (
+            <>
+              <div className="map-frame">
+                <WorldMap
+                  mode="country"
+                  focusName={mapName}
+                  height={COUNTRY_MAP_HEIGHT}
+                  cities={data.cities}
+                  landmarks={landmarkPins}
+                  onLandmarkClick={(slug) =>
+                    navigate(`/continent/${continent.slug}/country/${countrySlug}/landmark/${slug}`)
+                  }
+                />
+              </div>
+              <div className="map-caption" aria-hidden="true" />
+            </>
+          )}
         </div>
-      ) : (
-        <div className="map-container map-container-focus">
-          <WorldMap
-            mode="country"
-            focusName={mapName}
-            height={data.cities ? 340 : 220}
-            cities={data.cities}
-            landmarks={landmarkPins}
-            onLandmarkClick={(slug) =>
-              navigate(`/continent/${continent.slug}/country/${countrySlug}/landmark/${slug}`)
-            }
-          />
-        </div>
-      )}
-        <NeighborMap countryName={mapName ?? data.country} />
+        <NeighborMap countryName={mapName ?? data.country} height={COUNTRY_MAP_HEIGHT} />
       </div>
 
       <StatesSection countryName={data.country} continentSlug={continent.slug} countrySlug={countrySlug} />

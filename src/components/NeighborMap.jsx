@@ -57,7 +57,7 @@ function mainlandFeature(feature) {
  *
  * countryName: the country's name in the world map (its map_name).
  */
-export default function NeighborMap({ countryName }) {
+export default function NeighborMap({ countryName, height = HEIGHT }) {
   const navigate = useNavigate()
   const { status, featureCollection, colorByName, neighborsByName } = useWorldAtlas()
   const { continents } = useCountriesIndex()
@@ -93,14 +93,14 @@ export default function NeighborMap({ countryName }) {
       .fitExtent(
         [
           [PADDING, PADDING],
-          [WIDTH - PADDING, HEIGHT - PADDING],
+          [WIDTH - PADDING, height - PADDING],
         ],
         { type: 'FeatureCollection', features: fitFeatures }
       )
 
     const [targetX, targetY] = projection(targetPoint)
     return { focus, neighborFeatures, path: geoPath(projection), target: { x: targetX, y: targetY } }
-  }, [featureCollection, neighborsByName, countryName])
+  }, [featureCollection, neighborsByName, countryName, height])
 
   if (status !== 'ready' || !view) return null
 
@@ -108,10 +108,11 @@ export default function NeighborMap({ countryName }) {
   const neighborCount = neighborFeatures.length
 
   return (
-    <div className="map-container map-container-focus neighbor-map">
+    <div className="country-map-column">
+      <div className="map-frame">
       <svg
         className="world-map world-map-focus"
-        viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
+        viewBox={`0 0 ${WIDTH} ${height}`}
         role="img"
         aria-label={`${countryName} and its neighbouring countries`}
       >
@@ -144,7 +145,8 @@ export default function NeighborMap({ countryName }) {
           </g>
         )}
       </svg>
-      <p className="neighbor-map-note">
+      </div>
+      <p className="map-caption neighbor-map-note">
         {`◎ ${countryName}. `}
         {neighborCount === 0
           ? 'No land neighbours (island or overseas territory).'

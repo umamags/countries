@@ -1,7 +1,8 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "country": "United States",
-  "states": [
+  "coverage": "50 states + District of Columbia + 5 inhabited territories",
+  "places": [
     {
       "state": "Alabama",
       "file": "alabama.json",
@@ -11,6 +12,12 @@
     {
       "state": "Alaska",
       "file": "alaska.json",
+      "blogs": 5,
+      "youtube_videos": 5
+    },
+    {
+      "state": "American Samoa",
+      "file": "american-samoa.json",
       "blogs": 5,
       "youtube_videos": 5
     },
@@ -51,6 +58,12 @@
       "youtube_videos": 5
     },
     {
+      "state": "District of Columbia",
+      "file": "district-of-columbia.json",
+      "blogs": 5,
+      "youtube_videos": 5
+    },
+    {
       "state": "Florida",
       "file": "florida.json",
       "blogs": 5,
@@ -59,6 +72,12 @@
     {
       "state": "Georgia",
       "file": "georgia.json",
+      "blogs": 5,
+      "youtube_videos": 5
+    },
+    {
+      "state": "Guam",
+      "file": "guam.json",
       "blogs": 5,
       "youtube_videos": 5
     },
@@ -207,6 +226,12 @@
       "youtube_videos": 5
     },
     {
+      "state": "Northern Mariana Islands",
+      "file": "northern-mariana-islands.json",
+      "blogs": 5,
+      "youtube_videos": 5
+    },
+    {
       "state": "Ohio",
       "file": "ohio.json",
       "blogs": 5,
@@ -227,6 +252,12 @@
     {
       "state": "Pennsylvania",
       "file": "pennsylvania.json",
+      "blogs": 5,
+      "youtube_videos": 5
+    },
+    {
+      "state": "Puerto Rico",
+      "file": "puerto-rico.json",
       "blogs": 5,
       "youtube_videos": 5
     },
@@ -257,6 +288,12 @@
     {
       "state": "Texas",
       "file": "texas.json",
+      "blogs": 5,
+      "youtube_videos": 5
+    },
+    {
+      "state": "U.S. Virgin Islands",
+      "file": "us-virgin-islands.json",
       "blogs": 5,
       "youtube_videos": 5
     },
