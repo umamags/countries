@@ -25,21 +25,37 @@ function loadWorldAtlas() {
       .then((topology) => {
         const geometries = topology.objects.countries.geometries
         const featureCollection = feature(topology, topology.objects.countries)
-        const colorByName = colorCountries(geometries, neighbors(geometries))
-        return { featureCollection, colorByName }
+        const neighborLists = neighbors(geometries)
+        const colorByName = colorCountries(geometries, neighborLists)
+        // Land neighbours by country name (from shared borders in the topology).
+        const neighborsByName = new Map()
+        geometries.forEach((g, i) => {
+          const name = g.properties?.name
+          if (!name) return
+          neighborsByName.set(
+            name,
+            neighborLists[i].map((j) => geometries[j].properties?.name).filter(Boolean)
+          )
+        })
+        return { featureCollection, colorByName, neighborsByName }
       })
   }
   return atlasPromise
 }
 
 export function useWorldAtlas() {
-  const [state, setState] = useState({ status: 'loading', featureCollection: null, colorByName: null })
+  const [state, setState] = useState({
+    status: 'loading',
+    featureCollection: null,
+    colorByName: null,
+    neighborsByName: null,
+  })
 
   useEffect(() => {
     let cancelled = false
     loadWorldAtlas()
-      .then(({ featureCollection, colorByName }) => {
-        if (!cancelled) setState({ status: 'ready', featureCollection, colorByName })
+      .then(({ featureCollection, colorByName, neighborsByName }) => {
+        if (!cancelled) setState({ status: 'ready', featureCollection, colorByName, neighborsByName })
       })
       .catch((err) => {
         if (!cancelled) setState({ status: 'error', featureCollection: null, colorByName: null, error: err.message })

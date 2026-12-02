@@ -5,6 +5,7 @@ import { useCountry } from '../data/useCountry'
 import { useFavorites } from '../data/FavoritesContext'
 import WorldMap from '../components/WorldMap'
 import StatesSection from '../components/StatesSection'
+import NeighborMap from '../components/NeighborMap'
 import LivingInCinema from '../components/LivingInCinema'
 import FlagModal from '../components/FlagModal'
 import Breadcrumb from '../components/Breadcrumb'
@@ -141,6 +142,7 @@ export default function CountryDetailPage() {
         </button>
       </div>
 
+      <div className="country-maps-row">
       {data.reference_map ? (
         <div className="reference-map">
           <img
@@ -171,6 +173,8 @@ export default function CountryDetailPage() {
           />
         </div>
       )}
+        <NeighborMap countryName={mapName ?? data.country} />
+      </div>
 
       <StatesSection countryName={data.country} continentSlug={continent.slug} countrySlug={countrySlug} />
 

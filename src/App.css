@@ -446,6 +446,52 @@
   fill: var(--text-h);
 }
 
+/* Country map and neighbouring-countries map, side by side */
+
+.country-maps-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 26px;
+}
+
+.country-maps-row > .map-container,
+.country-maps-row > .reference-map {
+  max-width: none;
+}
+
+/* Target marking the country on the neighbour map. Drawn as a light ring with a
+   dark outline so it reads on both the accent-coloured country and the map colours. */
+.neighbor-target {
+  pointer-events: none;
+}
+
+.neighbor-target circle {
+  fill: none;
+  stroke: var(--text-h);
+  stroke-width: 2;
+  paint-order: stroke;
+  stroke-linejoin: round;
+}
+
+.neighbor-target .neighbor-target-dot {
+  fill: var(--text-h);
+  stroke: none;
+}
+
+.neighbor-map-note {
+  margin: 8px 0 0;
+  font-size: 0.9em;
+  color: var(--text);
+}
+
+@media (max-width: 720px) {
+  .country-maps-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Blogs and suggested videos, side by side */
 
 .blogs-videos-row {
