@@ -187,6 +187,8 @@ export default function CountryDetailPage() {
         <NeighborMap countryName={mapName ?? data.country} height={COUNTRY_MAP_HEIGHT} />
       </div>
 
+      <LivingInCinema blogs={data.blogs} videos={data.five_youtube_video_titles} />
+
       <StatesSection countryName={data.country} continentSlug={continent.slug} countrySlug={countrySlug} />
 
       {data.flag && (
@@ -248,8 +250,6 @@ export default function CountryDetailPage() {
 
       <LandmarkList items={data.landmarks} continentSlug={continent.slug} countrySlug={countrySlug} />
       <CulturalEventList items={data.cultural_events} />
-
-      <LivingInCinema blogs={data.blogs} videos={data.five_youtube_video_titles} />
 
       {data.food_writeup && (
         <section className="detail-section">

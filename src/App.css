@@ -956,6 +956,12 @@
   flex-direction: column;
 }
 
+/* Wider variant for definitions modals that carry an infographic
+   (AidLoansFlow, EconomicMetricsInfographic) below the text. */
+.definitions-modal--wide {
+  max-width: 1120px;
+}
+
 .definitions-content {
   overflow-y: auto;
   flex: 1;

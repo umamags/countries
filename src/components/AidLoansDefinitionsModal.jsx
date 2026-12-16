@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import AidLoansFlow from './AidLoansFlow'
 
 export default function AidLoansDefinitionsModal({ onClose }) {
   const [content, setContent] = useState('')
@@ -24,7 +25,7 @@ export default function AidLoansDefinitionsModal({ onClose }) {
 
   return (
     <div className="video-modal-backdrop" onClick={onClose}>
-      <div className="definitions-modal" onClick={(e) => e.stopPropagation()}>
+      <div className="definitions-modal definitions-modal--wide" onClick={(e) => e.stopPropagation()}>
         <div className="video-modal-header">
           <span className="video-modal-title">Understanding Aid and Loans</span>
           <button type="button" className="video-modal-close" onClick={onClose} aria-label="Close definitions">
@@ -41,6 +42,7 @@ export default function AidLoansDefinitionsModal({ onClose }) {
               ))}
             </div>
           )}
+          <AidLoansFlow />
         </div>
       </div>
     </div>

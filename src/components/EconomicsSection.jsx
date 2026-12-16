@@ -392,6 +392,7 @@ export default function EconomicsSection({ economics }) {
 
       <HistoricalEvents economics={economics} />
 
+
       {showDefinitions && <DefinitionsModal onClose={() => setShowDefinitions(false)} />}
 
       {selectedChart && <ChartModal chart={selectedChart} onClose={() => setSelectedChart(null)} />}
