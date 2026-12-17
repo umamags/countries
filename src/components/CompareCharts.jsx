@@ -186,7 +186,6 @@ export default function CompareCharts({ countries }) {
   const refs = {
     gdp: useRef(null),
     debt: useRef(null),
-    exchange: useRef(null),
     debtUsd: useRef(null),
     inflation: useRef(null),
     population: useRef(null),
@@ -202,12 +201,6 @@ export default function CompareCharts({ countries }) {
           yKey="gross_debt_pct_gdp"
           title="Gross Debt (% of GDP)"
           containerRef={refs.debt}
-        />
-        <CombinedLineChart
-          countries={countries}
-          yKey="exchange_rate_usd"
-          title="Exchange Rate (per USD)"
-          containerRef={refs.exchange}
         />
         <CombinedBarChart
           countries={countries}

@@ -918,5 +918,273 @@
         "value_usd_billion": 27.3
       }
     ]
+  },
+  "currency_history": {
+    "currency": "Pound sterling",
+    "code": "GBP",
+    "unit": "GBP per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 FRED H.10 daily average; 2026 latest spot as labelled per entry",
+    "note": "Sterling is conventionally quoted the other way round; usd_per_gbp gives USD per 1 GBP.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 0.55651,
+        "usd_per_gbp": 1.79691
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 0.573272,
+        "usd_per_gbp": 1.74437
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 0.521505,
+        "usd_per_gbp": 1.91753
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 0.472181,
+        "usd_per_gbp": 2.11783
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 0.430295,
+        "usd_per_gbp": 2.32399
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 0.497641,
+        "usd_per_gbp": 2.00948
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 0.572447,
+        "usd_per_gbp": 1.74689
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 0.659725,
+        "usd_per_gbp": 1.51578
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 0.751807,
+        "usd_per_gbp": 1.33013
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 0.779246,
+        "usd_per_gbp": 1.28329
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 0.682197,
+        "usd_per_gbp": 1.46585
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 0.611927,
+        "usd_per_gbp": 1.63418
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 0.56217,
+        "usd_per_gbp": 1.77882
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 0.611173,
+        "usd_per_gbp": 1.6362
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 0.563177,
+        "usd_per_gbp": 1.77564
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 0.567015,
+        "usd_per_gbp": 1.76362
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 0.569774,
+        "usd_per_gbp": 1.75508
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 0.666757,
+        "usd_per_gbp": 1.4998
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 0.653427,
+        "usd_per_gbp": 1.53039
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 0.633668,
+        "usd_per_gbp": 1.57811
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 0.640958,
+        "usd_per_gbp": 1.56016
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 0.610836,
+        "usd_per_gbp": 1.6371
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 0.603824,
+        "usd_per_gbp": 1.65611
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 0.618057,
+        "usd_per_gbp": 1.61797
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 0.660931,
+        "usd_per_gbp": 1.51302
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 0.694655,
+        "usd_per_gbp": 1.43956
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 0.667223,
+        "usd_per_gbp": 1.49875
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 0.612472,
+        "usd_per_gbp": 1.63273
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 0.54618,
+        "usd_per_gbp": 1.8309
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 0.549998,
+        "usd_per_gbp": 1.81819
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 0.543487,
+        "usd_per_gbp": 1.83997
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 0.499772,
+        "usd_per_gbp": 2.00091
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 0.543966,
+        "usd_per_gbp": 1.83835
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 0.641919,
+        "usd_per_gbp": 1.55783
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 0.647179,
+        "usd_per_gbp": 1.54517
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 0.624141,
+        "usd_per_gbp": 1.6022
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 0.633047,
+        "usd_per_gbp": 1.57966
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 0.639661,
+        "usd_per_gbp": 1.56333
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 0.60773,
+        "usd_per_gbp": 1.64547
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 0.654545,
+        "usd_per_gbp": 1.52778
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 0.740634,
+        "usd_per_gbp": 1.35019
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 0.776977,
+        "usd_per_gbp": 1.28704
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 0.749532,
+        "usd_per_gbp": 1.33417
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 0.783445,
+        "usd_per_gbp": 1.27641
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 0.78,
+        "usd_per_gbp": 1.28205
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 0.727065,
+        "usd_per_gbp": 1.37539
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 0.811302,
+        "usd_per_gbp": 1.23259
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 0.804539,
+        "usd_per_gbp": 1.24295
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 0.782615,
+        "usd_per_gbp": 1.27777
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 0.758725,
+        "usd_per_gbp": 1.318
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": 0.746279,
+        "partial": true,
+        "latest_value": 0.774114,
+        "latest_date": "2026-12-11",
+        "latest_source": "FRED H.10 daily",
+        "usd_per_gbp": 1.33998
+      }
+    ]
   }
 }

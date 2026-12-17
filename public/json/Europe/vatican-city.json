@@ -312,5 +312,270 @@
     "top_exports": [],
     "top_imports": [],
     "note": "No UN Comtrade reporter data available."
+  },
+  "currency_history": {
+    "currency": "Euro",
+    "code": "EUR",
+    "unit": "EUR per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 FRED H.10 daily average; 2026 latest spot as labelled per entry",
+    "note": "Uses the euro (French franc / Spanish peseta / Italian lira before 1999). No separate long series is published; gaps filled with the euro-area rate.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 1.28743,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 1.18731,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 1.02699,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 0.937138,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 0.929358,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 1.15552,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 1.2407,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 1.30546,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 1.45511,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 1.50523,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 1.11026,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 0.918992,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 0.897944,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 0.96125,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 0.826111,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 0.84851,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 0.798459,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 0.84533,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 0.829721,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 0.732749,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 0.769379,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 0.886609,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 0.899704,
+        "note": "euro-area rate (no separate series published)"
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 0.939986,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 1.0864,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 1.118,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 1.06117,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 0.885084,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 0.80492,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 0.804606,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 0.796716,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 0.730424,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 0.682575,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 0.719551,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 0.755608,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 0.718609,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 0.7782,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 0.753236,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 0.753281,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 0.901805,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 0.903659,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 0.886729,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 0.847043,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 0.89344,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 0.877714,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 0.845756,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 0.951379,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 0.924717,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 0.924462
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 0.886185
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": 0.86995,
+        "partial": true,
+        "latest_value": 0.926784,
+        "latest_date": "2026-12-11",
+        "latest_source": "FRED H.10 daily"
+      }
+    ]
   }
 }

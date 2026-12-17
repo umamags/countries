@@ -186,5 +186,270 @@
     "top_exports": [],
     "top_imports": [],
     "note": "No UN Comtrade reporter data available."
+  },
+  "currency_history": {
+    "currency": "Australian dollar",
+    "code": "AUD",
+    "unit": "AUD per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 FRED H.10 daily average; 2026 latest spot as labelled per entry",
+    "note": "Uses the Australian dollar; no separate series published, Australian series used.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 0.820806,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 0.902521,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 0.874107,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 0.894829,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 0.878305,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 0.870082,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 0.986639,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 1.11119,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 1.13963,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 1.43281,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 1.49594,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 1.42706,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 1.27999,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 1.26559,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 1.28203,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 1.28441,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 1.36182,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 1.47182,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 1.36794,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 1.35052,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 1.27808,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 1.34822,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 1.59293,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 1.55005,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 1.72713,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 1.93646,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 1.84116,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 1.54087,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 1.36024,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 1.31174,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 1.32788,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 1.1945,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 1.19461,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 1.28002,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 1.08987,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 0.968791,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 0.965858,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 1.03617,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 1.10862,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 1.33202,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 1.34438,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 1.3044,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 1.33847,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 1.43897,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 1.45484,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 1.33189,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 1.44155,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 1.50633,
+        "note": "AUD rate (no separate series published)"
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 1.51652
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 1.55116
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": 1.42983,
+        "partial": true,
+        "latest_value": 1.53186,
+        "latest_date": "2026-12-11",
+        "latest_source": "FRED H.10 daily"
+      }
+    ]
   }
 }

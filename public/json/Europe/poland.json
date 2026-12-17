@@ -882,5 +882,222 @@
         "value_usd_billion": 6.85
       }
     ]
+  },
+  "currency_history": {
+    "currency": "Polish zloty",
+    "code": "PLN",
+    "unit": "PLN per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 ECB daily reference average (Frankfurter); 2026 latest spot as labelled per entry",
+    "note": "Pre-1995 values scaled into new zloty terms through the 1995 redenomination (10,000 old zloty = 1 new zloty); early values are official rates.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 0.000332
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 0.000332
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 0.000581
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 0.00332
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 0.00442167
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 0.00511525
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 0.00848242
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 0.009155
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 0.011324
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 0.0147142
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 0.0175287
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 0.0265083
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 0.0430546
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 0.143918
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 0.95
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 1.05761
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 1.36264
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 1.8115
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 2.27228
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 2.42498
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 2.6961
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 3.27929
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 3.4754
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 3.96711
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 4.34607
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 4.0939
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 4.08003
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 3.88908
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 3.65764
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 3.23548
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 3.10316
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 2.76795
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 2.40924
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 3.12014
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 3.0153
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 2.96285
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 3.25654
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 3.16062
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 3.15454
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 3.7695
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 3.94278
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 3.77933
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 3.61172
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 3.83937
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 3.89974
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 3.86192
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 4.45776
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 4.20367
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 3.97915
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 3.75865
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": 3.75015,
+        "partial": true,
+        "latest_value": 4.1607,
+        "latest_date": "2026-12-17",
+        "latest_source": "ECB daily reference (Frankfurter)"
+      }
+    ]
   }
 }

@@ -858,5 +858,270 @@
     "top_exports": [],
     "top_imports": [],
     "note": "No UN Comtrade reporter data available."
+  },
+  "currency_history": {
+    "currency": "New Taiwan dollar",
+    "code": "TWD",
+    "unit": "TWD per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 FRED H.10 daily average; 2026 latest spot as labelled per entry",
+    "note": "Taiwan is not in World Bank WDI; 1976-2023 are annual means of IMF IFS monthly rates, 2024-2026 from FRED H.10 daily.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 38.0,
+        "note": "IMF IFS monthly mean (WDI gap)"
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 38.0,
+        "note": "IMF IFS monthly mean (WDI gap)"
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 37.0537,
+        "note": "IMF IFS monthly mean (WDI gap)"
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 36.0207,
+        "note": "IMF IFS monthly mean (WDI gap)"
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 35.9962,
+        "note": "IMF IFS monthly mean (WDI gap)"
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 36.8485,
+        "note": "IMF IFS monthly mean (WDI gap)"
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 39.124,
+        "note": "IMF IFS monthly mean (WDI gap)"
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 39.285,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 39.636,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 39.9,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 37.8516,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 31.753,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 28.6364,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 26.4067,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 26.9179,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 26.7593,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 25.1603,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 26.4155,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 26.4648,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 26.4955,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 27.468,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 28.7751,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 33.5473,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 32.3222,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 31.2599,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 33.8243,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 34.5363,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 34.4047,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 33.3719,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 32.1312,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 32.5065,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 32.8547,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 31.5205,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 33.02,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 31.4974,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 29.3822,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 29.5581,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 29.68,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 30.2992,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 31.7443,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 32.2264,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 30.4016,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 30.1294,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 30.9049,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 29.4568,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 27.9366,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 29.7963,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 31.1525,
+        "note": "FRED H.10 daily average (WDI gap)"
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 32.1064
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 31.1663
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": 31.9316,
+        "partial": true,
+        "latest_value": 33.06,
+        "latest_date": "2026-12-11",
+        "latest_source": "FRED H.10 daily"
+      }
+    ]
   }
 }

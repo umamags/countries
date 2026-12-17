@@ -284,5 +284,270 @@
     "top_exports": [],
     "top_imports": [],
     "note": "No UN Comtrade reporter data available."
+  },
+  "currency_history": {
+    "currency": "New Zealand dollar",
+    "code": "NZD",
+    "unit": "NZD per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 FRED H.10 daily average; 2026 latest spot as labelled per entry",
+    "note": "Uses the New Zealand dollar; no separate series published, New Zealand series used.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 1.01018,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 1.03234,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 0.965308,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 0.979057,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 1.02756,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 1.15474,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 1.33377,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 1.4994,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 1.76409,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 2.02684,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 1.91106,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 1.69158,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 1.52779,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 1.67379,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 1.67852,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 1.73031,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 1.85968,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 1.84875,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 1.68695,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 1.52435,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 1.45479,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 1.5139,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 1.87044,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 1.89121,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 2.20423,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 2.38193,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 2.16126,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 1.72241,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 1.50848,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 1.41939,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 1.54304,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 1.36035,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 1.42222,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 1.59714,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 1.38761,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 1.26491,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 1.23468,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 1.21978,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 1.20486,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 1.4345,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 1.43528,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 1.40719,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 1.44548,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 1.51836,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 1.54284,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 1.41422,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 1.57718,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 1.62911,
+        "note": "NZD rate (no separate series published)"
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 1.65387
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 1.71861
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": 1.72816,
+        "partial": true,
+        "latest_value": 1.85701,
+        "latest_date": "2026-12-11",
+        "latest_source": "FRED H.10 daily"
+      }
+    ]
   }
 }

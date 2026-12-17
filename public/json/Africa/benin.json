@@ -855,5 +855,223 @@
         "value_usd_billion": 0.12
       }
     ]
+  },
+  "currency_history": {
+    "currency": "West African CFA franc",
+    "code": "XOF",
+    "unit": "XOF per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 IMF IFS monthly mean; 2026 latest spot as labelled per entry",
+    "note": "West African CFA franc, pegged to the euro at 655.957 per EUR (pegged to the French franc before 1999; devalued 50% in 1994).",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 238.95
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 245.68
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 225.656
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 212.722
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 211.28
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 271.731
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 328.606
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 381.066
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 436.957
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 449.263
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 346.306
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 300.537
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 297.848
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 319.008
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 272.265
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 282.107
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 264.692
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 283.163
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 555.205
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 499.148
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 511.552
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 583.669
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 589.952
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 615.473
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 710.208
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 732.398
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 693.713
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 579.897
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 527.338
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 527.258
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 522.426
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 478.634
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 446.0
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 470.293
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 494.794
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 471.249
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 510.556
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 493.9
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 493.757
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 591.212
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 592.606
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 580.657
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 555.446
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 585.951
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 574.295
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 554.608
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 622.912
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 606.655
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 606.345
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 595.489,
+        "note": "partial year, 7 months"
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": null,
+        "partial": true,
+        "latest_value": 613.495,
+        "latest_date": "2026-12-17",
+        "latest_source": "ExchangeRate-API spot"
+      }
+    ]
   }
 }

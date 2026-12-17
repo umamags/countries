@@ -1,0 +1,51 @@
+/* Sticky section tabs on the country page. Clicking a tab scrolls to its section. */
+.section-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin: 0 0 24px;
+  padding: 10px 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-tabs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.section-tab {
+  flex: 0 0 auto;
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-raised);
+  color: var(--text-h);
+  font-size: 14px;
+  font-family: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.section-tab:hover {
+  border-color: var(--accent-border);
+}
+
+.section-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.section-tab.is-active {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Leave room under the sticky bar when jumping to a section */
+.detail-anchor {
+  scroll-margin-top: 80px;
+}

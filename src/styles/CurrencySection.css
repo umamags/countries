@@ -1,0 +1,90 @@
+.currency-section {
+  margin-bottom: 28px;
+}
+
+.currency-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.currency-header h3 {
+  margin: 0;
+}
+
+.currency-download {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.currency-download:hover {
+  background: var(--bg-hover);
+}
+
+.currency-summary {
+  margin: 12px 0 8px 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.currency-summary strong {
+  color: var(--text-h);
+}
+
+.currency-controls {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 4px 0;
+}
+
+.currency-scale-btn {
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.currency-scale-btn.active {
+  color: var(--accent);
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+}
+
+.currency-chart {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.currency-note {
+  margin: 12px 0 0 0;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.currency-source {
+  font-size: 12px;
+  color: var(--text);
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .currency-download {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}

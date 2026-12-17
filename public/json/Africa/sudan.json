@@ -803,5 +803,223 @@
     "top_exports": [],
     "top_imports": [],
     "note": "No 2023 reporter data in UN Comtrade."
+  },
+  "currency_history": {
+    "currency": "Sudanese pound",
+    "code": "SDG",
+    "unit": "SDG per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 unavailable; 2026 latest spot as labelled per entry",
+    "note": "Annual series ends 2022 (WDI) / early 2023 (IMF), before the civil war; values scaled through the dinar/pound reforms.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 0.0003482
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 0.000348206
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 0.000377452
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 0.000429167
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 0.0005
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 0.000558858
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 0.0009523
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 0.0013
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 0.0013
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 0.00230402
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 0.0025
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 0.003
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 0.0045
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 0.0045
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 0.0045
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 0.00695564
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 0.0974317
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 0.159314
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 0.289609
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 0.580874
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 1.25079
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 1.57574
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 2.00802
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 2.5255
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 2.57123
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 2.58702
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 2.63306
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 2.60983
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 2.57905
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 2.43606
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 2.17153
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 2.0161
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 2.09016
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 2.30153
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 2.306
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 2.66662
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 3.57296
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 4.75676
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 5.73687
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 6.02573
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 6.21171
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 6.68336
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 24.3289
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 45.767
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 53.996
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 370.791
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 546.759
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 583.219,
+        "note": "IMF IFS monthly mean (WDI gap), 2 months"
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": null
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": null
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": null,
+        "partial": true,
+        "latest_value": 544.087,
+        "latest_date": "2026-12-17",
+        "latest_source": "ExchangeRate-API spot"
+      }
+    ]
   }
 }

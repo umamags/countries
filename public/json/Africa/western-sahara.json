@@ -288,5 +288,271 @@
     "top_exports": [],
     "top_imports": [],
     "note": "No UN Comtrade reporter data available."
+  },
+  "currency_history": {
+    "currency": "Moroccan dirham",
+    "code": "MAD",
+    "unit": "MAD per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 IMF IFS monthly mean (Morocco); 2026 latest spot as labelled per entry",
+    "note": "Uses the Moroccan dirham; no separate series published, Moroccan series used.",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 4.41931,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 4.50335,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 4.16667,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 3.89913,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 3.93665,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 5.1723,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 6.02302,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 7.11132,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 8.81054,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 10.0625,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 9.10444,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 8.35923,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 8.20915,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 8.48817,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 8.24234,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 8.70655,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 8.53787,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 9.29871,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 9.20271,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 8.54024,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 8.71588,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 9.52711,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 9.60442,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 9.80442,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 10.6256,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 11.303,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 11.0206,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 9.57438,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 8.86802,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 8.86501,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 8.79558,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 8.19233,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 7.75033,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 8.0571,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 8.41716,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 8.08987,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 8.62844,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 8.4055,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 8.40634,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 9.76435,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 9.80748,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 9.692,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 9.3861,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 9.61708,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 9.49685,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 8.98848,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 10.1607,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 10.1314,
+        "note": "Moroccan dirham rate (no separate series published)"
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 9.94236
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 9.57803,
+        "note": "partial year, 6 months"
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": null,
+        "partial": true,
+        "latest_value": 10.2898,
+        "latest_date": "2026-12-17",
+        "latest_source": "ExchangeRate-API spot"
+      }
+    ]
   }
 }

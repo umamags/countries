@@ -938,5 +938,221 @@
         "value_usd_billion": 1.23
       }
     ]
+  },
+  "currency_history": {
+    "currency": "New Zealand dollar",
+    "code": "NZD",
+    "unit": "NZD per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 FRED H.10 daily average; 2026 latest spot as labelled per entry",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 1.00489
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 1.03031
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 0.964425
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 0.978502
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 1.02668
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 1.15279
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 1.33261
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 1.49677
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 1.76399
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 2.02337
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 1.91316
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 1.69456
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 1.5264
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 1.67215
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 1.6762
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 1.73351
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 1.86179
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 1.85051
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 1.68652
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 1.52388
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 1.45485
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 1.51242
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 1.86825
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 1.88961
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 2.20115
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 2.37875
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 2.16219
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 1.7221
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 1.50868
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 1.42027
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 1.54206
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 1.36068
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 1.42273
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 1.60088
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 1.38783
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 1.26581
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 1.23428
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 1.21941
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 1.20543
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 1.43397
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 1.43653
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 1.40741
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 1.44526
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 1.51788
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 1.54206
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 1.4138
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 1.57718
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 1.62843
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 1.65387
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 1.71861
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": 1.72816,
+        "partial": true,
+        "latest_value": 1.85701,
+        "latest_date": "2026-12-11",
+        "latest_source": "FRED H.10 daily"
+      }
+    ]
   }
 }

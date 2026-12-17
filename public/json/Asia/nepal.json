@@ -842,5 +842,222 @@
     "top_exports": [],
     "top_imports": [],
     "note": "No 2023 reporter data in UN Comtrade."
+  },
+  "currency_history": {
+    "currency": "Nepalese rupee",
+    "code": "NPR",
+    "unit": "NPR per 1 USD, annual average (2026: year-to-date average + latest spot)",
+    "source": "World Bank WDI PA.NUS.FCRF 1976-2023 (via DBnomics); 2024-2025 IMF IFS monthly mean; 2026 latest spot as labelled per entry",
+    "rates": [
+      {
+        "year": 1976,
+        "exchange_rate_usd": 12.5
+      },
+      {
+        "year": 1977,
+        "exchange_rate_usd": 12.5
+      },
+      {
+        "year": 1978,
+        "exchange_rate_usd": 12.1105
+      },
+      {
+        "year": 1979,
+        "exchange_rate_usd": 12.0
+      },
+      {
+        "year": 1980,
+        "exchange_rate_usd": 12.0
+      },
+      {
+        "year": 1981,
+        "exchange_rate_usd": 12.3363
+      },
+      {
+        "year": 1982,
+        "exchange_rate_usd": 13.2438
+      },
+      {
+        "year": 1983,
+        "exchange_rate_usd": 14.5452
+      },
+      {
+        "year": 1984,
+        "exchange_rate_usd": 16.4594
+      },
+      {
+        "year": 1985,
+        "exchange_rate_usd": 18.2464
+      },
+      {
+        "year": 1986,
+        "exchange_rate_usd": 21.2298
+      },
+      {
+        "year": 1987,
+        "exchange_rate_usd": 21.8192
+      },
+      {
+        "year": 1988,
+        "exchange_rate_usd": 23.2892
+      },
+      {
+        "year": 1989,
+        "exchange_rate_usd": 27.1888
+      },
+      {
+        "year": 1990,
+        "exchange_rate_usd": 29.3692
+      },
+      {
+        "year": 1991,
+        "exchange_rate_usd": 37.255
+      },
+      {
+        "year": 1992,
+        "exchange_rate_usd": 42.7175
+      },
+      {
+        "year": 1993,
+        "exchange_rate_usd": 48.6072
+      },
+      {
+        "year": 1994,
+        "exchange_rate_usd": 49.3975
+      },
+      {
+        "year": 1995,
+        "exchange_rate_usd": 51.8903
+      },
+      {
+        "year": 1996,
+        "exchange_rate_usd": 56.692
+      },
+      {
+        "year": 1997,
+        "exchange_rate_usd": 58.0095
+      },
+      {
+        "year": 1998,
+        "exchange_rate_usd": 65.9758
+      },
+      {
+        "year": 1999,
+        "exchange_rate_usd": 68.2394
+      },
+      {
+        "year": 2000,
+        "exchange_rate_usd": 71.0938
+      },
+      {
+        "year": 2001,
+        "exchange_rate_usd": 74.9493
+      },
+      {
+        "year": 2002,
+        "exchange_rate_usd": 77.8766
+      },
+      {
+        "year": 2003,
+        "exchange_rate_usd": 76.1414
+      },
+      {
+        "year": 2004,
+        "exchange_rate_usd": 73.6736
+      },
+      {
+        "year": 2005,
+        "exchange_rate_usd": 71.3675
+      },
+      {
+        "year": 2006,
+        "exchange_rate_usd": 72.7556
+      },
+      {
+        "year": 2007,
+        "exchange_rate_usd": 66.415
+      },
+      {
+        "year": 2008,
+        "exchange_rate_usd": 69.7617
+      },
+      {
+        "year": 2009,
+        "exchange_rate_usd": 77.5734
+      },
+      {
+        "year": 2010,
+        "exchange_rate_usd": 73.2624
+      },
+      {
+        "year": 2011,
+        "exchange_rate_usd": 74.02
+      },
+      {
+        "year": 2012,
+        "exchange_rate_usd": 85.2258
+      },
+      {
+        "year": 2013,
+        "exchange_rate_usd": 93.0844
+      },
+      {
+        "year": 2014,
+        "exchange_rate_usd": 97.5548
+      },
+      {
+        "year": 2015,
+        "exchange_rate_usd": 102.405
+      },
+      {
+        "year": 2016,
+        "exchange_rate_usd": 107.384
+      },
+      {
+        "year": 2017,
+        "exchange_rate_usd": 104.512
+      },
+      {
+        "year": 2018,
+        "exchange_rate_usd": 108.93
+      },
+      {
+        "year": 2019,
+        "exchange_rate_usd": 112.609
+      },
+      {
+        "year": 2020,
+        "exchange_rate_usd": 118.345
+      },
+      {
+        "year": 2021,
+        "exchange_rate_usd": 118.134
+      },
+      {
+        "year": 2022,
+        "exchange_rate_usd": 125.199
+      },
+      {
+        "year": 2023,
+        "exchange_rate_usd": 132.115
+      },
+      {
+        "year": 2024,
+        "exchange_rate_usd": 133.727
+      },
+      {
+        "year": 2025,
+        "exchange_rate_usd": 137.6,
+        "note": "partial year, 6 months"
+      },
+      {
+        "year": 2026,
+        "exchange_rate_usd": null,
+        "partial": true,
+        "latest_value": 147.554,
+        "latest_date": "2026-12-17",
+        "latest_source": "ExchangeRate-API spot"
+      }
+    ]
   }
 }
