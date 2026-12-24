@@ -4,6 +4,7 @@ import { FavoritesProvider } from './data/FavoritesContext'
 import Layout from './components/Layout'
 import ContinentsPage from './pages/ContinentsPage'
 import CountryListPage from './pages/CountryListPage'
+import CountryTablePage from './pages/CountryTablePage'
 import CountryDetailPage from './pages/CountryDetailPage'
 import LandmarkDetailPage from './pages/LandmarkDetailPage'
 import StateDetailPage from './pages/StateDetailPage'
@@ -27,6 +28,7 @@ export default function App() {
               path="continent/:continentSlug/country/:countrySlug/state/:stateSlug"
               element={<StateDetailPage />}
             />
+            <Route path="country-list" element={<CountryTablePage />} />
             <Route path="compare" element={<ComparePage />} />
           </Route>
         </Routes>

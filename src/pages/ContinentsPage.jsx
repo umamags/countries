@@ -1,58 +1,16 @@
 import { useMemo } from 'react'
-import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useCountriesIndex } from '../data/IndexContext'
 import { useFavorites } from '../data/FavoritesContext'
 import WorldMap from '../components/WorldMap'
 import Breadcrumb from '../components/Breadcrumb'
-import CountryTable from '../components/CountryTable'
-import '../styles/CountryTable.css'
 
-// Home page with two tabs: "Explore" (map, continents, favorites) and "Country List".
-// The active tab lives in the URL (?view=list) so it survives reloads and back/forward.
+// Home page: map, continents and favorites. The Country List lives on its own page.
 export default function ContinentsPage() {
-  const [searchParams, setSearchParams] = useSearchParams()
-  const view = searchParams.get('view') === 'list' ? 'list' : 'explore'
-
-  const selectView = (next) => {
-    setSearchParams(next === 'list' ? { view: 'list' } : {}, { replace: true })
-  }
-
   return (
     <div className="page">
       <Breadcrumb items={[{ label: 'Home' }]} />
-      <div className="home-tabs" role="tablist" aria-label="Home sections">
-        <button
-          type="button"
-          role="tab"
-          id="tab-explore"
-          aria-selected={view === 'explore'}
-          aria-controls="panel-explore"
-          className="home-tab"
-          onClick={() => selectView('explore')}
-        >
-          Explore
-        </button>
-        <button
-          type="button"
-          role="tab"
-          id="tab-list"
-          aria-selected={view === 'list'}
-          aria-controls="panel-list"
-          className="home-tab"
-          onClick={() => selectView('list')}
-        >
-          Country List
-        </button>
-      </div>
-      {view === 'list' ? (
-        <div role="tabpanel" id="panel-list" aria-labelledby="tab-list">
-          <CountryTable />
-        </div>
-      ) : (
-        <div role="tabpanel" id="panel-explore" aria-labelledby="tab-explore">
-          <ExploreView />
-        </div>
-      )}
+      <ExploreView />
     </div>
   )
 }

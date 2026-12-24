@@ -216,6 +216,22 @@
   max-width: 100%;
 }
 
+/* Plain header link (Country List), styled to sit beside the Compare button. */
+.header-nav-link {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  background: var(--bg-raised);
+  color: var(--text-h);
+  border-radius: 8px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.header-nav-link:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
 .compare-button {
   padding: 8px 16px;
   border: 1px solid var(--accent-border);

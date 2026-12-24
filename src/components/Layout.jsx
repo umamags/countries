@@ -11,6 +11,9 @@ export default function Layout() {
         </Link>
         <div className="header-controls">
           <SearchBox />
+          <Link to="/country-list" className="header-nav-link">
+            Country List
+          </Link>
           <Link to="/compare" className="compare-button">
             Compare Countries
           </Link>

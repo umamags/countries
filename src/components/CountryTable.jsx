@@ -9,9 +9,9 @@ const COLUMNS = [
   { key: 'continent', label: 'Continent', type: 'text' },
   { key: 'population', label: 'Population', type: 'number' },
   { key: 'area', label: 'Area (km²)', type: 'number' },
+  { key: 'populationDensity', label: 'Density (per km²)', type: 'number' },
   { key: 'gdp', label: 'Latest GDP', type: 'number' },
   { key: 'gdpPerCapita', label: 'GDP per capita (USD)', type: 'number' },
-  { key: 'currency', label: 'Currency', type: 'text' },
   { key: 'rate', label: 'Latest rate (per USD)', type: 'number' },
   { key: 'headOfState', label: 'Head of state', type: 'text' },
 ]
@@ -27,9 +27,17 @@ function formatGdp(row) {
   const text = bn >= 1000 ? `${(bn / 1000).toLocaleString(undefined, { maximumFractionDigits: 2 })} tn` : `${bn.toLocaleString(undefined, { maximumFractionDigits: 2 })} bn`
   return (
     <>
-      ${text} <span className="country-table-muted">({row.gdpYear})</span>
+      ${text}
+      <span className="country-gdp-year">{row.gdpYear}</span>
     </>
   )
+}
+
+function formatDensity(value) {
+  if (value === null || value === undefined) return '—'
+  if (value >= 100) return value.toLocaleString(undefined, { maximumFractionDigits: 0 })
+  if (value >= 10) return value.toLocaleString(undefined, { maximumFractionDigits: 1 })
+  return value.toLocaleString(undefined, { maximumFractionDigits: 2 })
 }
 
 function formatRate(value) {
@@ -70,15 +78,19 @@ export default function CountryTable() {
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState({ key: 'name', type: 'text', dir: 'asc' })
 
-  const { rows, parseError, total } = useMemo(() => {
+  // Sequence numbers (#) are assigned here, over the full list, and only change when the
+  // sort changes. Filtering afterwards just hides rows, so the numbers of visible rows can skip.
+  const sequenced = useMemo(() => {
     const all = data?.countries ?? []
-    const result = filterRows(all, query)
-    const sorted = [...result.rows].sort((a, b) => {
-      const col = COLUMNS.find((c) => c.key === sort.key)
-      return compareRows(a, b, sort.key, col.type, sort.dir)
-    })
-    return { rows: sorted, parseError: result.error, total: all.length }
-  }, [data, query, sort])
+    const col = COLUMNS.find((c) => c.key === sort.key)
+    const sorted = [...all].sort((a, b) => compareRows(a, b, sort.key, col.type, sort.dir))
+    return sorted.map((row, index) => ({ ...row, seq: index + 1 }))
+  }, [data, sort])
+
+  const { rows, parseError, total } = useMemo(() => {
+    const result = filterRows(sequenced, query)
+    return { rows: result.rows, parseError: result.error, total: sequenced.length }
+  }, [sequenced, query])
 
   const toggleSort = (column) => {
     setSort((prev) => {
@@ -143,9 +155,9 @@ export default function CountryTable() {
             </tr>
           </thead>
           <tbody>
-            {rows.map((row, index) => (
+            {rows.map((row) => (
               <tr key={`${row.continentSlug}-${row.slug}`}>
-                <td className="num country-seq">{index + 1}</td>
+                <td className="num country-seq">{row.seq}</td>
                 <td>
                   {row.continentSlug && row.slug ? (
                     <Link to={`/continent/${row.continentSlug}/country/${row.slug}`}>{row.name}</Link>
@@ -158,16 +170,18 @@ export default function CountryTable() {
                   {formatCount(row.population, row.populationText)}
                 </td>
                 <td className="num">{formatCount(row.area)}</td>
-                <td className="num" title={row.gdp === null ? undefined : `Latest GDP, year ${row.gdpYear}`}>
+                <td className="num">{formatDensity(row.populationDensity)}</td>
+                <td className="num country-gdp" title={row.gdp === null ? undefined : `Latest GDP, year ${row.gdpYear}`}>
                   {formatGdp(row)}
                 </td>
                 <td className="num">
                   {row.gdpPerCapita === null ? '—' : `$${Math.round(row.gdpPerCapita).toLocaleString()}`}
                 </td>
-                <td>{row.currency || '—'}</td>
                 <td className="num" title={row.rateDate ? `${row.rateUnit}, as of ${row.rateDate}` : undefined}>
                   {formatRate(row.rate)}
-                  {row.rate !== null && row.rateUnit && <span className="country-table-muted"> {row.currencyCode}</span>}
+                  {row.rate !== null && row.rateUnit && (
+                    <span className="country-table-muted"> {row.currency || row.currencyCode}</span>
+                  )}
                 </td>
                 <td>{row.headOfState || '—'}</td>
               </tr>

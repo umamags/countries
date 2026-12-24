@@ -5,7 +5,7 @@
 //   - field OP value: e.g. "population > 1M", "currency = EUR", "continent : asia"
 //
 // Fields and operators:
-//   population, area, gdp, rate, gdppc (GDP per capita)
+//   population, area, gdp, rate, gdppc (GDP per capita), density (people per km²)
 //                                numbers   =  !=  >  >=  <  <=   (value: 1M, 2.5bn, 1,000,000 ...)
 //   country, continent, head     text      =  != (exact, case-insensitive)   :  ~ (partial)
 //                                head = head of state
@@ -23,6 +23,7 @@ const FIELDS = {
   gdp: { kind: 'number', label: 'gdp' },
   rate: { kind: 'number', label: 'rate' },
   gdppc: { kind: 'number', label: 'gdppc' },
+  density: { kind: 'number', label: 'density' },
   head: { kind: 'text', label: 'head' },
 }
 
@@ -32,6 +33,7 @@ const ALIASES = {
   exchange: 'rate',
   name: 'country',
   pcgdp: 'gdppc',
+  pd: 'density',
   hos: 'head',
   leader: 'head',
 }
@@ -125,6 +127,7 @@ const NUMBER_FIELDS = {
   gdp: 'gdp',
   rate: 'rate',
   gdppc: 'gdpPerCapita',
+  density: 'populationDensity',
 }
 
 function compareNumber(actual, op, expected) {

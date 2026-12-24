@@ -68,6 +68,9 @@ for (const continent of index.continents) {
     const population = parseNumber(d.population)
     // GDP per head: latest GDP (USD) divided by the profile's current population.
     const gdpPerCapita = gdp && population ? gdp.usd / population : null
+    // People per square kilometre: population divided by area (km²).
+    const area = parseNumber(d.area)
+    const populationDensity = population !== null && area ? population / area : null
     const code = d.currency_history?.code || null
     rows.push({
       name: country.name,
@@ -76,7 +79,8 @@ for (const continent of index.continents) {
       continentSlug: continent.slug,
       population,
       populationText: d.population ?? null,
-      area: parseNumber(d.area),
+      area,
+      populationDensity,
       gdp: gdp ? gdp.usd : null,
       gdpYear: gdp ? gdp.year : null,
       gdpPerCapita,
