@@ -5,7 +5,7 @@ export default function Footer() {
         <p>&copy; {new Date().getFullYear()} <a href="https://ai-lab.in">Mahesh Natarajan</a></p>
         <nav className="footer-links">
           <a href="/quiz-app">
-            Quiz App
+            Quiz
           </a>
           <a href="/trains">
             Trains
@@ -21,6 +21,18 @@ export default function Footer() {
           </a>
           <a href="/healthcare">
             HealthCare
+          </a>
+          <a href="/business_domains">
+            Business
+          </a>
+          <a href="/history">
+            History
+          </a>
+          <a href="/languages">
+            Languages
+          </a>
+          <a href="/religion">
+            Religion
           </a>
         </nav>
       </div>
